@@ -23,6 +23,15 @@ It asks me if I am sure about my decision, very helpful.
 
 - Use '.' to specify that any character can match, but it has to exist.
 
+**Man:**
+
+- Use man man and inspect sections.
+
+```bash
+man printf
+man 3 printf
+```
+
 **Other info:**
 
 - Use less instead of cat, it's life changing;
