@@ -23,9 +23,13 @@ It asks me if I am sure about my decision, very helpful.
 
 - Use '.' to specify that any character can match, but it has to exist.
 
-*Demo time!*
+**Other info:**
 
-Having fun inside /usr/share/dict/words
+- Use less instead of cat, it's life changing;
+
+- Abuse pipes.
+
+*Demo time! Having fun inside /usr/share/dict/words*
 
 ## Challenges:
 
